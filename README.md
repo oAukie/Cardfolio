@@ -2,15 +2,17 @@
 
 A Windows desktop ledger for sports card sellers. Track inventory, record eBay sales and expenses in USD, and see what you keep after fees, postage and card costs.
 
-**[Download Cardfolio 1.1 Beta 1 for Windows x64](https://github.com/oAukie/Cardfolio/releases/download/v1.1.0-beta.1/Cardfolio-Windows-x64-Preview.zip)** · [Visit the website](https://oaukie.github.io/Cardfolio/) · [Try the interactive demo](https://oaukie.github.io/Cardfolio/demo/)
+**[Download Cardfolio 1.1 Beta 2 for Windows x64](https://github.com/oAukie/Cardfolio/releases/download/v1.1.0-beta.2/Cardfolio-Windows-x64.zip)** · [Visit the website](https://oaukie.github.io/Cardfolio/) · [Try the interactive demo](https://oaukie.github.io/Cardfolio/demo/)
 
-**New in the Windows beta** · Import US English eBay Orders CSV files from Seller Hub, review each sale and keep inventory manual. Live eBay sign-in and background syncing are disabled. Back up your ledger before upgrading.
+**New in the Windows beta** · Switch between local seller profiles with separate inventory, sales and backups. Your existing records stay in **My ledger**. Anyone using the same Windows login can switch profiles.
+
+Import US English eBay Orders CSV files from Seller Hub, review each sale and keep inventory manual. Live eBay sign-in and background syncing are disabled. Back up your ledger before upgrading.
 
 ![Cardfolio overview with fictional transactions](docs/assets/overview.png)
 
 ## Getting started
 
-1. Download **Cardfolio-Windows-x64-Preview.zip** from the [latest release](https://github.com/oAukie/Cardfolio/releases/latest).
+1. Download **Cardfolio-Windows-x64.zip** from the [latest release](https://github.com/oAukie/Cardfolio/releases/latest).
 2. Right-click the ZIP and choose **Extract All**.
 3. Open the extracted Cardfolio folder and double-click **Open Cardfolio.cmd**. Keep the runtime folder beside the launcher.
 
