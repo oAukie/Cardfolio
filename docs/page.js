@@ -4,7 +4,7 @@ for(const button of options)button.onclick=()=>{
  const name=button.dataset.view
  for(const other of options)other.setAttribute('aria-pressed',String(other===button))
  picture.src=preview.href='assets/'+name+'.png'
- picture.alt='Cardfolio '+name+' with sample data'
+ picture.alt='JJ’s Card Corner '+name+' with sample data'
  document.querySelector('#explore').href='demo/#'+name
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)picture.animate([{opacity:.5,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'})
 }
